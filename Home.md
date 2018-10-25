@@ -17,3 +17,10 @@ Welcome to the - wiki!
 * `ᚼᛚᚢᛏᛅᚱ` -> (hlutar - things) `__VA_ARGS__`
 
 
+### File extensions (Alchemical symbols)
+https://unicode.org/charts/PDF/U1F700.pdf
+* `.⎔` -> Юᓂ곧⎔ source file
+* `.☊` -> header
+* `.🝞` -> sublimation U+1F75E , substitutions
+
+
