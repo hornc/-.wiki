@@ -14,5 +14,6 @@ Welcome to the - wiki!
 * `᛭` -> `#`
 * `᛭ᚱᛁᛋᛏᛅ` -> (rista - cut/carve) `#define`
 * `᛭ᛋᚴᛁᛒᛅ` -> (skipa - place / occupy / load a ship) `#include`
+* `ᚼᛚᚢᛏᛅᚱ` -> (hlutar - things) `__VA_ARGS__`
 
 
